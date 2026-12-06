@@ -1,0 +1,434 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f8faff;
+  color: #0f172a;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.25);
+  color: #1e1b4b;
+}
+
+/* Vibrant Stripe / Apple Style Multi-Color Aurora Mesh Background */
+.aurora-page-bg {
+  background-color: #f8faff;
+  background-image:
+    radial-gradient(at 12% 8%, rgba(6, 182, 212, 0.16) 0px, transparent 48%),
+    radial-gradient(at 88% 10%, rgba(139, 92, 246, 0.18) 0px, transparent 50%),
+    radial-gradient(at 52% 28%, rgba(236, 72, 153, 0.12) 0px, transparent 52%),
+    radial-gradient(at 15% 65%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+    radial-gradient(at 85% 75%, rgba(245, 158, 11, 0.12) 0px, transparent 50%);
+}
+
+/* Subtle Colorful Prism Grid Overlay */
+.cyber-grid-bg {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+}
+
+/* Animated Multi-Color Gradient Text */
+.text-prism-gradient {
+  background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 35%, #ec4899 70%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Enterprise Glass Card */
+.prism-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  box-shadow: 0 20px 50px -15px rgba(79, 70, 229, 0.08), 0 4px 16px -4px rgba(6, 182, 212, 0.06);
+}
+
+/* Custom Enterprise Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #818cf8, #06b6d4);
+  border-radius: 9999px;
+  border: 2px solid #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #6366f1, #0891b2);
+}
+
+/* Luxury Glassmorphism & Enterprise Product Surface */
+.glass-luxury {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 10px 40px -10px rgba(99, 102, 241, 0.08), 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.glass-dark-luxury {
+  background: rgba(10, 15, 29, 0.92);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  box-shadow: 0 25px 60px -15px rgba(6, 182, 212, 0.18);
+}
+
+/* Enterprise Clean Card & Elevation */
+.enterprise-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 10px 30px -10px rgba(99, 102, 241, 0.06);
+  border-radius: 1.25rem;
+  transition: all 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.enterprise-card:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 12px 36px -8px rgba(99, 102, 241, 0.12), 0 4px 12px -2px rgba(6, 182, 212, 0.08);
+  transform: translateY(-2px);
+}
+
+/* High-End Terminal Chrome */
+.terminal-card {
+  background: #090d16;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  box-shadow: 0 20px 50px -10px rgba(15, 23, 42, 0.35), 0 0 25px rgba(99, 102, 241, 0.10);
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+/* Card Elevate Micro-Interaction */
+.card-elevate {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease;
+}
+
+.card-elevate:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px -12px rgba(99, 102, 241, 0.12), 0 4px 12px rgba(6, 182, 212, 0.06);
+}
+
+/* Tabular numbers for cryptographic metrics */
+.tabular-stat {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Animated Shimmer for Badges */
+@keyframes badgeShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-badge {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 50%, rgba(255, 255, 255, 0) 100%);
+  background-size: 200% 100%;
+  animation: badgeShimmer 3.5s infinite;
+}
+
+/* Luminous Rainbow Accent Ring on Hover */
+.rainbow-hover-ring {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.rainbow-hover-ring::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, #6366f1, #06b6d4, #10b981, #f59e0b, #ec4899);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.rainbow-hover-ring:hover::before {
+  opacity: 1;
+}
+
+/* Keyframes for High-End SaaS Animations */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(0.8deg); }
+}
+
+@keyframes floatDelayed {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(6px) rotate(-0.8deg); }
+}
+
+@keyframes soundWave {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+@keyframes laserScan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  50% { opacity: 0.8; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatDelayed 6s ease-in-out infinite 1.5s;
+}
+
+.soundwave-bar-1 { animation: soundWave 0.9s ease-in-out infinite; }
+.soundwave-bar-2 { animation: soundWave 0.7s ease-in-out infinite 0.2s; }
+.soundwave-bar-3 { animation: soundWave 1.1s ease-in-out infinite 0.4s; }
+.soundwave-bar-4 { animation: soundWave 0.8s ease-in-out infinite 0.1s; }
+
+/* Threat Intelligence Marquee Stream */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.ticker-fade-mask {
+  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+}
+
+/* =========================================================================
+   AUTHENTIC CYBER OPERATIONS & THREAT INTELLIGENCE SOC DESIGN SYSTEM
+   (MODERN LIGHT LUXURY CYBER THEME - PEARL / ICE-BLUE WITH RADIANT AURORAS)
+========================================================================= */
+
+/* Modern Cyber Light Luxury Pearl Canvas with High-Tech Ambient Aurora Mesh */
+.cyber-matrix-bg {
+  background-color: #f8faff;
+  background-image:
+    radial-gradient(at 15% 10%, rgba(6, 182, 212, 0.16) 0px, transparent 45%),
+    radial-gradient(at 85% 15%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+    radial-gradient(at 50% 45%, rgba(16, 185, 129, 0.10) 0px, transparent 48%),
+    radial-gradient(at 20% 80%, rgba(244, 63, 94, 0.10) 0px, transparent 45%),
+    radial-gradient(at 80% 85%, rgba(6, 182, 212, 0.12) 0px, transparent 50%),
+    linear-gradient(to right, rgba(99, 102, 241, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* World-Class Modern Light Glassmorphic Cyber Card */
+.cyber-pro-card,
+.cyber-hud-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.08), 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cyber-pro-card:hover,
+.cyber-hud-card:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 20px 45px -12px rgba(99, 102, 241, 0.16), 0 4px 16px -2px rgba(6, 182, 212, 0.10);
+  transform: translateY(-2.5px);
+}
+
+/* Luminous Laser Top Border Accents */
+.cyber-laser-top {
+  position: relative;
+}
+
+.cyber-laser-top::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent 0%, #06b6d4 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cyber-laser-crimson::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent 0%, #f43f5e 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cyber-laser-emerald::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent 0%, #10b981 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cyber-laser-amber::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent 0%, #f59e0b 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.cyber-laser-purple::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent 0%, #a855f7 50%, transparent 100%);
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Subtle Corner Accent Markers */
+.cyber-hud-brackets,
+.cyber-crimson-brackets,
+.cyber-emerald-brackets {
+  position: relative;
+}
+
+/* Subtle Glowing Ring Highlights */
+.cyber-glow-cyan {
+  box-shadow: 0 0 25px -4px rgba(6, 182, 212, 0.25);
+}
+
+.cyber-glow-crimson {
+  box-shadow: 0 0 25px -4px rgba(244, 63, 94, 0.25);
+}
+
+.cyber-glow-emerald {
+  box-shadow: 0 0 25px -4px rgba(16, 185, 129, 0.25);
+}
+
+/* Radar Sweep Animation */
+@keyframes cyberRadarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-radar-sweep {
+  animation: cyberRadarSweep 5s linear infinite;
+  transform-origin: center;
+}
+
+/* Tactical Luminous Glow Text (High-Contrast Light Cyber Mode) */
+.text-cyber-glow {
+  text-shadow: 0 0 12px rgba(6, 182, 212, 0.35);
+}
+
+.text-crimson-glow {
+  text-shadow: 0 0 12px rgba(225, 29, 72, 0.35);
+}
+
+.text-emerald-glow {
+  text-shadow: 0 0 12px rgba(16, 185, 129, 0.35);
+}
+
+.text-amber-glow {
+  text-shadow: 0 0 12px rgba(217, 119, 6, 0.35);
+}
+
+/* Scanline Overlay for Cyber Command Deck */
+.cyber-scanline {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.03) 50%
+  ),
+  linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.01),
+    rgba(0, 255, 0, 0.005),
+    rgba(0, 0, 255, 0.01)
+  );
+  background-size: 100% 4px, 6px 100%;
+  pointer-events: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.22s ease-out both;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+
